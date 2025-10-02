@@ -1,0 +1,323 @@
+@font-face {
+    font-family: neue;
+    src: url(/assets/NeueMachina-Regular_DQCmjH1st.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #111;
+}
+
+nav {
+    top: 0;
+    width: 100%;
+    position: fixed;
+    backdrop-filter: blur(5px);
+    padding: 15px 70px;
+    display: flex;
+    justify-content: space-between;
+    font-family: neue, sans-serif;
+    font-weight: 100;
+    color: white;
+}
+
+nav img {
+    height: 40px;
+    width: auto;
+    cursor: pointer;
+}
+
+.nav1 {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    font-size: 24px;
+    line-height: 1.4;
+    gap: 15px;
+    cursor: pointer;
+}
+
+.nav2 {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    font-size: 22px;
+    gap: 15px;
+}
+
+.nav2 h6 {
+    padding: 8px 20px;
+    cursor: pointer;
+}
+
+.nav2 button {
+    padding: 8px 22px;
+    color: #111;
+    background-color: #24Cfa6;
+    border-radius: 4px;
+    border: none;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.nav3 {
+    display: none;
+    align-items: center;
+    justify-content: flex-end;
+    font-size: 28px;
+    gap: 15px;
+    cursor: pointer;
+}
+
+main {
+    margin: 0;
+    font-family: neue, sans-serif;
+    color: white;
+}
+
+.italic {
+    font-style: italic;
+}
+
+.green {
+    color: #24Cfa6;
+}
+
+.main1 {
+    margin: 80px;
+    padding: 90px;
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.main1 h1 {
+    font-size: 78px;
+    line-height: 0.9;
+    text-align: center;
+    font-weight: 100;
+}
+
+.mobile {
+    display: none;
+}
+
+.main1 button {
+    display: inline-block;
+    width: auto;
+    padding: 10px 32px;
+    font-size: 20px;
+    color: #111;
+    background-color: #24Cfa6;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+.side-text {
+    margin-right: 55px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    text-align: left;
+    font-size: 12px;
+}
+
+.milestones {
+    padding: 130px 0px 5px 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+}
+
+.milestone h4 {
+    font-size: 25px;
+}
+
+.milestone p {
+    font-size: 20px;
+}
+
+.main2 {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 58px;
+}
+
+.main2 h3 {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    font-size: 42px;
+    line-height: 1;
+    font-weight: 200;
+}
+
+.video {
+    width: 100%;
+    max-width: 952px;
+    margin: auto;
+}
+
+.video iframe {
+    width: 100%;
+    height: auto;
+    margin: auto;
+    display: block;
+    aspect-ratio: 16/9;
+    border-radius: 20px;
+    border: none;
+}
+
+.main2 button {
+    margin: auto;
+    padding: 10px 30px;
+    background-color: #24Cfa6;
+    color: #111;
+    font-size: 21px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+@media (max-width:600px) {
+    nav {
+        padding: 10px 15px;
+    }
+
+    nav img {
+        height: 30px;
+        width: auto;
+    }
+
+    .nav1 {
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        font-size: 18px;
+        line-height: 1.4;
+        gap: 15px;
+    }
+
+    .nav2 {
+        display: none;
+    }
+
+    .nav3 {
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        font-size: 28px;
+        gap: 5px;
+    }
+
+    .nav3 h6 {
+        padding: 7px 5px;
+    }
+
+    .desktop {
+        display: none;
+    }
+
+    .mobile {
+        display: inline-block;
+    }
+
+    .main {
+        margin: 0;
+        padding: 0;
+    }
+
+    .main1 {
+        padding: 160px 0px 120px 0px;
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .main1 h1 {
+        margin: 0;
+        width: 100%;
+        font-size: 50px;
+        line-height: 0.9;
+        text-align: center;
+        font-weight: 100;
+    }
+
+    .main1 button {
+        margin-top: 45px;
+        display: inline-block;
+        width: auto;
+        padding: 10px 25px;
+        font-size: 20px;
+        background-color: #24Cfa6;
+        border-radius: 8px;
+        border: none;
+        cursor: pointer;
+    }
+
+    .side-text {
+        display: none;
+    }
+
+    .milestones {
+        padding: 120px 0px 0px 0px;
+        display: flex;
+        justify-content: center;
+        gap: 7px;
+    }
+
+    .milestone h4 {
+        font-size: 15px;
+    }
+
+    .milestone p {
+        padding: 0px 22px;
+        font-size: 12px;
+        white-space: nowrap;
+    }
+
+    .main2 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .main2 h3 {
+        text-align: center;
+        font-size: 21px;
+        line-height: 1;
+        font-weight: 200;
+    }
+
+    .video {
+        width: 92%;
+    }
+
+    .video iframe {
+        width: 100%;
+        aspect-ratio: 16/9;
+        display: block;
+        border-radius: 20px;
+        border: none;
+    }
+
+    .btn2 {
+        display: inline-block;
+        color: #111;
+        background-color: #24Cfa6;
+    }
+
+
+}
