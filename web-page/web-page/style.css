@@ -1,0 +1,506 @@
+@font-face {
+    font-family: neue;
+    src: url(/assets/NeueMachina-Regular_DQCmjH1st.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: neue;
+    background-color: #111;
+}
+
+nav {
+    top: 0;
+    width: 100%;
+    position: fixed;
+    backdrop-filter: blur(5px);
+    padding: 15px 70px;
+    display: flex;
+    justify-content: space-between;
+    font-family: neue, sans-serif;
+    font-weight: 100;
+    color: white;
+}
+
+nav img {
+    height: 40px;
+    width: auto;
+    cursor: pointer;
+}
+
+.nav1 {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    font-size: 24px;
+    line-height: 1.4;
+    gap: 15px;
+    cursor: pointer;
+}
+
+.nav2 {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    font-size: 22px;
+    gap: 15px;
+}
+
+.nav2 h6 {
+    padding: 8px 20px;
+    cursor: pointer;
+}
+
+.nav2 button {
+    padding: 8px 22px;
+    color: #111;
+    background-color: #24Cfa6;
+    border-radius: 4px;
+    border: none;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.nav3 {
+    display: none;
+    align-items: center;
+    justify-content: flex-end;
+    font-size: 28px;
+    gap: 15px;
+    cursor: pointer;
+}
+
+main {
+    padding: 0px 70px;
+    font-family: neue, sans-serif;
+    color: white;
+}
+
+.italic {
+    font-style: italic;
+}
+
+.green {
+    color: #24Cfa6;
+}
+
+.main1 {
+    margin-top: 80px;
+    padding: 90px;
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.main1 h1 {
+    font-size: 78px;
+    line-height: 0.9;
+    text-align: center;
+    font-weight: 100;
+}
+
+.mobile {
+    display: none;
+}
+
+.main1 button {
+    display: inline-block;
+    width: auto;
+    padding: 10px 32px;
+    font-size: 20px;
+    color: #111;
+    background-color: #24Cfa6;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+.side-text {
+    margin-right: 70px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    text-align: left;
+    font-size: 12px;
+}
+
+.milestones {
+    padding: 130px 0px 5px 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+}
+
+.milestone h4 {
+    font-size: 25px;
+}
+
+.milestone p {
+    font-size: 20px;
+}
+
+.main2 {
+    margin: 85px 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 58px;
+}
+
+
+.main2 h3 {
+    text-align: center;
+    font-size: 42px;
+    line-height: 1;
+    font-weight: 200;
+}
+
+.video {
+    width: 100%;
+    max-width: 952px;
+    margin: auto;
+}
+
+.video iframe {
+    width: 100%;
+    height: auto;
+    margin: auto;
+    display: block;
+    aspect-ratio: 16/9;
+    border-radius: 20px;
+    border: none;
+}
+
+.main2 button {
+    margin: auto;
+    padding: 10px 30px;
+    background-color: #24Cfa6;
+    color: #111;
+    font-size: 21px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+.main3 {
+    margin: 150px 0px;
+}
+
+.main3 h1 {
+    font-size: 42px;
+}
+
+.courses {
+    margin: 60px 0;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.course {
+    border-radius: 12px;
+    width: 350px;
+    height: auto;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+}
+
+.body {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.container {
+    width: 100%;
+    height: 237px;
+    margin: auto;
+    background-color: #181818B3;
+    padding: 28px 22px 260px 25px;
+    border-radius: 0px 0px 12px 12px;
+    display: flex;
+    flex-direction: column;
+}
+
+.img {
+    position: relative;
+}
+
+.course1 .img img {
+    filter: brightness(50%);
+    border-radius: 12px 12px 0 0;
+    width: 100%;
+}
+
+.img img {
+    border-radius: 12px 12px 0 0;
+    width: 100%;
+}
+
+.course1 .sub-txt {
+    font-weight: 400;
+    filter: brightness(50%);
+    position: absolute;
+    top: 5%;
+    right: 2%;
+    font-size: 9px;
+    background-color: #E9E9E9;
+    color: #000000;
+    padding: 3px 11px;
+    border-radius: 4px;
+}
+
+.sub-txt {
+    font-weight: 400;
+    position: absolute;
+    top: 5%;
+    right: 2%;
+    font-size: 9px;
+    background-color: #E9E9E9;
+    color: #000000;
+    padding: 3px 11px;
+    border-radius: 4px;
+}
+
+.img-txt {
+    color: #E9E9E9;
+    font-size: 22px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+#red {
+    background-color: #882727;
+}
+
+.top {
+    margin-bottom: 100px;
+}
+
+.top h3 {
+    font-weight: 200;
+    margin: 0px 0px 10px 0px;
+}
+
+.top p {
+    font-weight: 300;
+    padding: 4px 11px;
+    display: inline;
+    border-radius: 5px;
+    border: none;
+    background-color: #2C2C2C;
+    color: #E9E9E9;
+
+}
+
+.bottom {
+    display: flex;
+    justify-content: space-between;
+}
+
+.course1 .left {
+    display: flex;
+    gap: 20px;
+}
+
+.left {
+    display: flex;
+    gap: 9px;
+}
+
+.course1 .bottom p {
+    font-weight: 500;
+    padding: 4px 10px;
+    border-radius: 5px;
+    color: #000000;
+    background-color: #ffffff;
+    margin: 0px 0px 7px;
+}
+
+.bottom p {
+    font-weight: 500;
+    padding: 4px 9px;
+    border-radius: 5px;
+    color: #000000;
+    background-color: #ffffff;
+    margin: 0px 0px 7px;
+}
+
+.course1 #btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 9px 35px;
+    border-radius: 12px;
+    width: 100%;
+    height: auto;
+    cursor: pointer;
+    background-color: #9E9E9E;
+    color: #2C2C2C;
+}
+
+#btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 9px 35px;
+    border-radius: 12px;
+    width: 100%;
+    height: auto;
+    cursor: pointer;
+    background-color: #24Cfa6;
+    color: #2C2C2C;
+}
+
+@media (max-width:600px) {
+    nav {
+        padding: 10px 15px;
+    }
+
+    nav img {
+        height: 30px;
+        width: auto;
+    }
+
+    .nav1 {
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        font-size: 18px;
+        line-height: 1.4;
+        gap: 15px;
+    }
+
+    .nav2 {
+        display: none;
+    }
+
+    .nav3 {
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        font-size: 28px;
+        gap: 5px;
+    }
+
+    .nav3 h6 {
+        padding: 7px 5px;
+    }
+
+    .desktop {
+        display: none;
+    }
+
+    .mobile {
+        display: inline-block;
+    }
+
+    main {
+        margin: 0px;
+        padding: 0px 16px;
+    }
+
+    .main1 {
+        margin-top: 275px;
+        padding: 00px;
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .main1 h1 {
+        width: 100%;
+        font-size: 50px;
+        line-height: 0.9;
+        text-align: center;
+        font-weight: 100;
+    }
+
+    .main1 button {
+        margin-top: 45px;
+        display: inline-block;
+        width: auto;
+        padding: 10px 25px;
+        font-size: 20px;
+        background-color: #24Cfa6;
+        border-radius: 8px;
+        border: none;
+        cursor: pointer;
+    }
+
+    .side-text {
+        display: none;
+    }
+
+    .milestones {
+        margin: 140px 0 0 0;
+        padding: 0px;
+        display: flex;
+        justify-content: center;
+        gap: 7px;
+    }
+
+    .milestone h4 {
+        font-size: 15px;
+    }
+
+    .milestone p {
+        padding: 0px 22px;
+        font-size: 12px;
+        white-space: nowrap;
+    }
+
+    .main2 {
+        margin: 125px 0px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 45px;
+    }
+
+    .main2 h3 {
+        text-align: center;
+        font-size: 21px;
+        line-height: 1;
+        font-weight: 200;
+    }
+
+    .video {
+        padding: 5px 0;
+        width: 92%;
+    }
+
+    .video iframe {
+        width: 100%;
+        aspect-ratio: 16/9;
+        display: block;
+        border-radius: 20px;
+        border: none;
+    }
+
+    .main2 button {
+        margin: auto;
+        padding: 10px 25px;
+        background-color: #24Cfa6;
+        color: #111;
+        font-size: 18px;
+        border-radius: 8px;
+        border: none;
+        cursor: pointer;
+    }
+
+}
